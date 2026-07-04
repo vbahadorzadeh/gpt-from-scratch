@@ -1,0 +1,22 @@
+# Core deep learning framework
+# PyTorch with MPS (Metal Performance Shaders) support is built-in for Apple Silicon
+torch>=2.1.0
+
+# Hugging Face datasets library - makes downloading standard ML datasets trivial
+datasets>=2.14.0
+
+# tiktoken - OpenAI's fast BPE tokenizer (used by GPT-2/GPT-4)
+# BPE = Byte-Pair Encoding, a subword tokenization algorithm
+tiktoken>=0.5.1
+
+# Gradio - instant web UI for ML models, no frontend code needed
+gradio>=4.0.0
+
+# Numerical computing foundation
+numpy>=1.24.0
+
+# Progress bars for long-running operations
+tqdm>=4.65.0
+
+# System resource monitoring (CPU %, RAM, MPS memory)
+psutil>=5.9.0
